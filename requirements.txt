@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+opencv-python
+numpy
+scikit-learn
+joblib
+pytesseract
+matplotlib
+seaborn
+pillow
+tensorflow
+google-genai
+python-dotenv
